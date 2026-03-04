@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abstract Factory Pattern - Formularios</title>
+  
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link id="theme-stylesheet" rel="stylesheet" href="css/neobrutalismo.css">
+    <style>
+        .theme-selector {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+        .theme-btn {
+            margin: 5px;
+            padding: 10px 20px;
+            cursor: pointer;
+            border: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        .theme-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        .container {
+            max-width: 600px;
+            margin-top: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div class="theme-selector">
+        <button class="theme-btn" onclick="changeTheme('neobrutalismo')">🤘 Neobrutalismo</button>
+        <button class="theme-btn" onclick="changeTheme('glassmorphism')">✨ Glassmorphism</button>
+        <button class="theme-btn" onclick="changeTheme('darktech')">👾 Darktech</button>
+        <button class="theme-btn" onclick="changeTheme('minimalist')">🎯 Minimalist</button>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12" id="form-container">
+                <!-- El formulario se generará dinámicamente -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/IAbstractFactory.js"></script>
+    <script src="js/IButton.js"></script>
+    <script src="js/IForm.js"></script>
+    <script src="js/ILabel.js"></script>
+    <script src="js/IInput.js"></script>
+    <script src="js/Button.js"></script>
+    <script src="js/Form.js"></script>
+    <script src="js/Label.js"></script>
+    <script src="js/Input.js"></script>
+    <script src="js/NeobrutalismoFactory.js"></script>
+    <script src="js/GlassmorphismFactory.js"></script>
+    <script src="js/DarktechFactory.js"></script>
+    <script src="js/MinimalistFactory.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

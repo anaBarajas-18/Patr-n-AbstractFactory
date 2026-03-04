@@ -1,0 +1,72 @@
+/* Estilos Minimalist */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    padding: 20px;
+}
+
+.minimalist-form {
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eaeef2;
+}
+
+.minimalist-form form {
+    width: 100%;
+}
+
+.minimalist-label {
+    color: #1a1e24;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+    letter-spacing: -0.2px;
+    display: block;
+}
+
+.minimalist-input {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 12px;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+    width: 100%;
+    margin-top: 4px;
+}
+
+.minimalist-input:focus {
+    box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.1);
+    border-color: #0d6efd;
+    outline: none;
+}
+
+.minimalist-btn {
+    background: #0d6efd;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    width: 100%;
+    transition: all 0.2s ease;
+    margin-top: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+.minimalist-btn:hover {
+    background: #0b5ed7;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.3);
+}
+
+.text-center {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #1a1e24;
+}

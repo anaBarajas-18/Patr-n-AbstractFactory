@@ -1,0 +1,86 @@
+/* Estilos Neobrutalismo */
+body {
+    background-color: #f1f5f9;
+    font-family: 'Arial Black', sans-serif;
+    padding: 20px;
+}
+
+.neobrutalismo-form {
+    background: white;
+    padding: 40px;
+    border: 4px solid #000;
+    box-shadow: 8px 8px 0px #000;
+}
+
+.neobrutalismo-form form {
+    width: 100%;
+}
+
+.neobrutalismo-label {
+    color: #000;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    display: block;
+    font-size: 0.9rem;
+}
+
+.neobrutalismo-input {
+    border: 3px solid #000;
+    border-radius: 0px;
+    padding: 12px;
+    font-weight: bold;
+    background: white;
+    box-shadow: 4px 4px 0px #000;
+    width: 100%;
+    margin-top: 4px;
+}
+
+.neobrutalismo-input:focus {
+    outline: none;
+    box-shadow: 2px 2px 0px #000;
+    transform: translate(2px, 2px);
+}
+
+.neobrutalismo-btn {
+    background-color: #ffde03;
+    color: black;
+    border: 3px solid #000;
+    border-radius: 0px;
+    font-weight: 900;
+    text-transform: uppercase;
+    padding: 12px 30px;
+    width: 100%;
+    box-shadow: 5px 5px 0px #000;
+    transition: all 0.1s ease;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.neobrutalismo-btn:hover {
+    background-color: #ffeb3b;
+    transform: translate(-2px, -2px);
+    box-shadow: 7px 7px 0px #000;
+}
+
+.neobrutalismo-btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0px #000;
+}
+
+/* Ajustes para los contenedores */
+.mb-3 {
+    margin-bottom: 1.5rem !important;
+}
+
+.text-center {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 30px !important;
+    border-bottom: 3px solid #000;
+    padding-bottom: 15px;
+}
